@@ -1,27 +1,35 @@
 # Accessibility modding
 
-A skill for Claude Code that helps you make games playable for blind and low vision people, even if you've never modded before.
+Hi, and welcome! Is there a game you'd love to play, but it doesn't talk? This is a skill for Claude Code that helps you make a mod for it, so blind and low vision people can play. You don't need to have modded before.
 
-The knowledge comes from my own modding: what worked, what failed, and why. It's written by AI, for the AI that helps you. You're welcome to read it too.
+If you've ever thought "I'm too stupid for this": you aren't. A lot of this knowledge just never gets shared. So here's mine: what worked, what failed, and why.
 
-**This isn't a "make me a mod" button.** You choose the game, play it, and say what you heard. Claude does the digging and writes the code. Expect a rough draft within a day, something decent in about a week, and a polished mod in a month or more. Things will go wrong on the way. That's normal, and it doesn't mean you're too stupid for this.
+## Why it's useful
 
-## Why I made this
+You could ask an AI to mod a game without this. The trouble is that it often starts by guessing, and you can lose days to an idea that was never going to work. This skill gives it a better place to start:
+
+- **It looks before you build.** Maybe somebody already made a mod for your game, and you can just go play.
+- **It steers you away from dead ends,** like reading the screen with OCR or guessing the selection from colors. It looks for what the game itself knows.
+- **It explains things in plain words.** Ask "what does that mean?" or "why do we need that?" as often as you like.
+- **You don't need sight for this work.** You play and say what you heard. Claude reads the code and the logs.
+- **You're not stuck alone.** It can write a report, so someone you trust can see what was tried and help you.
+
+## What to expect
 
 **This isn't a catch-all solution, but it should get you off the ground.** My goal is a fair and equal footing, so that people can at least attempt this.
 
-It won't have an answer for every game. What it should do is train your brain and exercise it: asking why something works, checking instead of guessing, and testing what you built. That should be good for your mod's long-term health, too.
+It's also not a "make me a mod" button. You choose the game, play it, and say what you heard. Claude does the digging and writes the code. Expect a rough draft within a day, something decent in about a week, and a polished mod in a month or more. Things will go wrong on the way, and that's normal.
 
-## What it does
+What it should also do is train your brain and exercise it: asking why something works, checking instead of guessing, and testing what you built. That should be good for your mod's long-term health, too.
 
-- Checks first whether somebody already made a mod for your game.
-- Finds out what the game is built with, and how a mod can get in.
-- Helps you with menus, dialogue, battles, shops, shooters, fighting games, finding your way, audio descriptions and more.
-- Explains modding words, and gives you the reason when something isn't a good idea.
-- Writes a report another person can use to help you when you're stuck.
-- Looks for game files and passwords before you share your mod.
+## What it can help with
 
-Already a modder or a game developer? Tell it so. It won't treat you like a beginner.
+- Finding out what the game is built with, and how a mod can get in.
+- Menus, dialogue, battles, shops, shooters, fighting games, finding your way, audio descriptions and more.
+- Crashes, and mods that suddenly go silent.
+- Sharing your mod: it looks for game files and passwords first, and helps you pick a license.
+
+Already a modder or a game developer? You're welcome here too. Tell it so, and it won't treat you like a beginner.
 
 ## Four rules it doesn't break
 
@@ -36,7 +44,7 @@ Already a modder or a game developer? Tell it so. It won't treat you like a begi
 - [Claude Code](https://claude.com/claude-code) and a paid Claude plan
 - Python 3 for the helper scripts
 
-[How to install it](INSTALL.md)
+**Ready? [Here's how to install it](INSTALL.md).** Then just say what you want, like "I want to make a game accessible."
 
 ## This is an early version
 
@@ -44,7 +52,7 @@ Already a modder or a game developer? Tell it so. It won't treat you like a begi
 - No complete beginner has made a mod with it from start to finish yet.
 - Some pages say "not tested" where something hasn't been tried. Believe them.
 
-Something wrong or missing? Please open an issue. Leave out passwords, private things and game files.
+This is written by AI, for the AI that helps you, and you're welcome to read all of it. Something wrong or missing? Please open an issue. Leave out passwords, private things and game files.
 
 ## Thanks
 
