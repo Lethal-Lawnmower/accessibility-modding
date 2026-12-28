@@ -1,6 +1,6 @@
 # Someone new: "I want to mod this game"
 
-They open Claude Code and say that. They don't know what an engine or a hook is, or which tools exist. **They don't have to know it to begin.** They do have to know what they are starting. Many expect to ask and receive a finished mod.
+They start a session and say that. They don't know what an engine or a hook is, or which tools exist. **They don't have to know it to begin.** They do have to know what they are starting. Many expect to ask and receive a finished mod.
 
 ## The honest talk
 

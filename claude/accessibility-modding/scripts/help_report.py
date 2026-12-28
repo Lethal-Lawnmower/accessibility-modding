@@ -25,7 +25,7 @@ import first_look  # noqa: E402
 
 SOURCE = set("cs csproj sln c h cc cpp hpp rs py lua js ts java kt gd vb sh bat ps1 cmake md".split())
 DATA = set("toml ini cfg json xml yml yaml txt".split())  # Only packed when named.
-KEEP_OUT = re.compile(r"(?i)^(private|decomp.*|dump.*|extracted?|unpacked|corpus|cache|bin|obj|build|saves?|roms?|node_modules|help|\.git|\.claude|.*interop)$")
+KEEP_OUT = re.compile(r"(?i)^(private|decomp.*|dump.*|extracted?|unpacked|corpus|cache|bin|obj|build|saves?|roms?|node_modules|help|\.git|\.claude|\.codex|\.agents|.*interop)$")
 LOGS = ("BepInEx/LogOutput.log", "MelonLoader/Latest.log", "re2_framework_log.txt", "UE4SS.log")
 TROUBLE = re.compile(r"(?i)error|exception|fail|crash|could not|missing|denied")
 MAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")

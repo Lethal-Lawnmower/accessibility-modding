@@ -1,6 +1,6 @@
 # Accessibility modding
 
-Hi, and welcome! Is there a game you'd love to play, but it doesn't talk? This is a skill for Claude Code that helps you make a mod for it, so blind and low vision people can play. You don't need to have modded before.
+Hi, and welcome! Is there a game you'd love to play, but it doesn't talk? This is a skill for Claude Code and Codex that helps you make a mod for it, so blind and low vision people can play. You don't need to have modded before.
 
 If you've ever thought "I'm too stupid for this": you aren't. A lot of this knowledge just never gets shared. So here's mine: what worked, what failed, and why.
 
@@ -11,14 +11,14 @@ You could ask an AI to mod a game without this. The trouble is that it often sta
 - **It looks before you build.** Maybe somebody already made a mod for your game, and you can just go play.
 - **It steers you away from dead ends,** like reading the screen with OCR or guessing the selection from colors. It looks for what the game itself knows.
 - **It explains things in plain words.** Ask "what does that mean?" or "why do we need that?" as often as you like.
-- **You don't need sight for this work.** You play and say what you heard. Claude reads the code and the logs.
+- **You don't need sight for this work.** You play and say what you heard. The AI reads the code and the logs.
 - **You're not stuck alone.** It can write a report, so someone you trust can see what was tried and help you.
 
 ## What to expect
 
 **This isn't a catch-all solution, but it should get you off the ground.** My goal is a fair and equal footing, so that people can at least attempt this.
 
-It's also not a "make me a mod" button. You choose the game, play it, and say what you heard. Claude does the digging and writes the code. Expect a rough draft within a day, something decent in about a week, and a polished mod in a month or more. Things will go wrong on the way, and that's normal.
+It's also not a "make me a mod" button. You choose the game, play it, and say what you heard. The AI does the digging and writes the code. Expect a rough draft within a day, something decent in about a week, and a polished mod in a month or more. Things will go wrong on the way, and that's normal.
 
 What it should also do is train your brain and exercise it: asking why something works, checking instead of guessing, and testing what you built. That should be good for your mod's long-term health, too.
 
@@ -41,14 +41,20 @@ Already a modder or a game developer? You're welcome here too. Tell it so, and i
 ## What you need
 
 - A Windows or Linux computer with the game on it
-- [Claude Code](https://claude.com/claude-code) and a paid Claude plan
+- [Claude Code](https://claude.com/claude-code) with a paid Claude plan, **or** [Codex](https://developers.openai.com/codex/) with a ChatGPT plan that includes it
 - Python 3 for the helper scripts
 
-**Ready? [Here's how to install it](INSTALL.md).** Then just say what you want, like "I want to make a game accessible."
+**Ready? Pick yours:**
+
+- [Install it for Claude](claude/INSTALL.md)
+- [Install it for Codex](codex/INSTALL.md)
+
+Both have the same modding advice and scripts. Then just say what you want, like "I want to make a game accessible."
 
 ## This is an early version
 
 - The scripts pass their automatic tests on Linux. I haven't tried the whole skill on Windows or in the Claude app.
+- The Codex version is newer and hasn't been tried in Codex yet.
 - No complete beginner has made a mod with it from start to finish yet.
 - Some pages say "not tested" where something hasn't been tried. Believe them.
 
@@ -56,7 +62,7 @@ This is written by AI, for the AI that helps you, and you're welcome to read all
 
 ## Thanks
 
-- [buu420](https://github.com/buu420) wrote the pages on JRPGs, battles, audio descriptions and narration timing, plus five stories. Several fixes in the scripts come from buu420 too.
+- [buu420](https://github.com/buu420) wrote the pages on JRPGs, battles, audio descriptions and narration timing, plus five stories. The Codex version builds on the one buu420 made, and several fixes in the scripts come from buu420 too.
 - TheBlindOni let me use their .hack//G.U. mod as an example.
 
 **buu420's voice isn't part of this.** In buu420's words: "Anyone can use the same process I use to make audio descriptions. Nobody has my permission to use or imitate my voice."

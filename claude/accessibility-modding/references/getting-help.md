@@ -32,7 +32,7 @@ It writes `help/HELP-REPORT.md`: system, engine, loaders, last changes, own file
 
 **A short message they can paste,** in their own voice, without words they wouldn't use:
 
-> Hi! I'm making [game] talk for blind players, with Claude's help. [What works] works. The problem: [what they notice]. We tried [two things], and it still [what happens]. My AI wrote a report with the details. Would you like to have a look?
+> Hi! I'm making [game] talk for blind players, with an AI's help. [What works] works. The problem: [what they notice]. We tried [two things], and it still [what happens]. My AI wrote a report with the details. Would you like to have a look?
 
 **The package,** if the helper wants to see the code:
 
@@ -47,7 +47,7 @@ It packs the finished report and the project's own code into `help/help-package.
 - Read the report to them in short, and say what is in it. They decide who gets it.
 - **Never post, mail or upload it yourself** without a clear yes for that place.
 - Private message or public? Logs belong in a private one.
-- **Who? Anyone they trust, or anyone willing to help.** It needn't be a modder: a friend can give the report to their own Claude. Other places: an accessibility modding community, or the maker of the loader or mod they build on, where that project takes questions. Read the rules there first. The person chooses; don't name someone as a contact who hasn't agreed, and don't promise that anyone will answer.
+- **Who? Anyone they trust, or anyone willing to help.** It needn't be a modder: a friend can give the report to their own AI. Other places: an accessibility modding community, or the maker of the loader or mod they build on, where that project takes questions. Read the rules there first. The person chooses; don't name someone as a contact who hasn't agreed, and don't promise that anyone will answer.
 - A helper never needs a password, remote control of the computer, or the game's files. If someone asks for one, warn the person.
 
 ## 6. When an answer comes back

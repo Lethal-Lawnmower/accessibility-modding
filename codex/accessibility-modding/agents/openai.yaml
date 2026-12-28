@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Accessibility Modding"
+  short_description: "Make games playable for blind and low vision people"
+  default_prompt: "Use $accessibility-modding. I want to make a game accessible."

@@ -103,10 +103,10 @@ Nearly all of modding is this circle: find, hook, speak, listen, repair.
 - **Anti-cheat:** watches for changes to the game, mostly in online games.
 - *In a project:* we never get around either one.
 
-## Working with Claude
+## Working with an AI
 
 - **Prompt:** what you write to the AI. Bad spelling is fine.
-- **Model:** which AI is answering, such as Opus or Haiku.
+- **Model:** which AI is answering. One company has several; bigger ones are better at hard problems and use up more of the limit.
 - **Skill:** a folder of instructions for the AI. This toolbox is one.
 - **Token:** a small piece of text. Usage limits depend on how many are read and written.
 - **Context:** what the AI has in view right now. A long chat fills it, and details can get lost. *In a project:* that is why we keep notes in files.
